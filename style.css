@@ -1,0 +1,174 @@
+body{
+    margin: 0 ;
+    padding: 0;
+    
+    width: 100vw;
+    height: 350vh;
+    overflow-x: hidden;
+}
+.bg{
+    height: 80vh;
+    background: url(./asset/logo/Accessoires\ de\ luxe\ élégants\ et\ raffinés.png);
+    
+}
+header h1{
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: darkslategrey;
+}
+.acceuil{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+
+}
+
+.acceuil nav{
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 35px;
+    padding: 50px;
+
+}
+li{
+    color: brown;
+    justify-content: space-between;
+    padding: 35px;
+    text-decoration: none;
+    list-style-type: none;
+
+
+}
+.h2{
+    display: flex;
+    width: 500px;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    padding-bottom: 15px;
+}
+h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.shop{
+    display: flex;
+    width: 97%;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-left: 20px;
+    border: 2px solid black;
+    height: 40vh;
+    border-radius: 10px;
+    
+    margin-left: 15px;
+    margin-right: 15px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.c1 p{
+    margin: 0;
+    padding-left: 25px;
+    margin-left:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+
+}
+.c2 p{
+    margin: 0;
+    padding-left: 25px;
+    margin-left:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+
+}
+.c3 p{
+    margin: 0;
+    padding-right: 25px;
+    margin-right:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+    padding-left: 15px;
+
+}
+.c3 {
+     padding-right: 50px;
+     border: 2px solid black;
+
+}
+.c1 {
+     padding-right: 50px;
+     border: 2px solid black;
+
+}
+.c2 {
+     padding-right: 50px;
+     border: 2px solid black;
+
+}
+.shop2{
+    display: flex;
+    width: 97%;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-left: 20px;
+    border: 2px solid black;
+    height: 43vh;
+    border-radius: 10px;
+    
+    margin-left: 15px;
+    margin-right: 15px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.m1 p{
+    margin: 0;
+    padding-left: 25px;
+    margin-left:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+
+}
+.m2 p{
+    margin: 0;
+    padding-left: 25px;
+    margin-left:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+
+}
+.m3 p{
+    margin: 0;
+    padding-right: 25px;
+    margin-right:15px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: chartreuse;
+    padding-left: 15px;
+    margin-top: 0;
+   
+
+
+}
+.m3 {
+     padding-right: 50px;
+     border: 2px solid black;
+
+}
+.m1 {
+     margin-top: 10px;
+     border: 2px solid black;
+
+}
+.m2 {
+     
+     border: 2px solid black;
+     margin-top: 10px;
+     
+
+}
